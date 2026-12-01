@@ -1,0 +1,14 @@
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Exported mockups and test images (keep artwork out of the repo)
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.heic
+node_modules/
